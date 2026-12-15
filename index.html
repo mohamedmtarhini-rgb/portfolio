@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Mahdi Tarhini portfolio</title>
+<meta name="claude:search" content="A digital engineering portfolio for a final-year mechanical engineering student. Visitors move between pages for the final year project, four course projects, and a reflection on growth and future direction, with renders, photos, a product video and downloadable reports. Light aluminium-grey pages with black type and orange accents, in the style of a personal portfolio website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--ink:light-dark(#0e0f10,#ececed);--soft:light-dark(#4a4d52,#a9acb2);--card:light-dark(#ffffff,#1d1f22);--line:light-dark(#cfd1d5,#2e3136);--acc:#ff4f00;--acc-ink:light-dark(#c23b00,#ff7a3d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Geist,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:600;line-height:1.08;margin:0 0 .5em;letter-spacing:-.015em}
+h1{font-size:clamp(36px,5.4vw,56px)}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:20px;line-height:1.25}
+p{margin:0 0 1em;max-width:68ch}a{color:var(--acc-ink)}img{max-width:100%;display:block}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}.wrap{max-width:1240px;margin-inline:auto}
+.soft{color:var(--soft)}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.brand{font-weight:600;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:10px;margin-right:auto}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--acc);display:inline-block}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;padding:10px 14px;border-radius:999px;font-weight:500;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{background:var(--card)}nav a[aria-current=page]{background:var(--ink);color:var(--bg)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+</style>
+<header><div class="wrap">
+<a class="brand" href="#home"><i></i>Mohamed Mahdi Tarhini</a>
+<nav aria-label="Main">
+<a href="#home" data-v="home">Home</a>
+<a href="#fyp" data-v="fyp">Final year project</a>
+<a href="#projects" data-v="projects">Projects</a>
+<a href="#growth" data-v="growth">Growth &amp; direction</a>
+</nav>
+</div></header>
+
+<main>
+
+<!-- ================= HOME ================= -->
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero .lede{font-size:clamp(18px,1.7vw,21px);color:var(--soft);max-width:34em}
+.portrait{border-radius:18px;overflow:hidden;aspect-ratio:4/5;background:var(--card);position:relative}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 38%}
+.portrait figcaption{position:absolute;left:12px;bottom:12px;background:var(--acc);color:#fff;font-size:13px;font-weight:600;padding:6px 10px;border-radius:8px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.tags li{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 12px;font-size:14px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;font-size:15px;border:0;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.or{background:var(--acc);color:#fff}
+.story{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.story .card h3{display:flex;gap:10px;align-items:baseline}
+.story .card b{color:var(--acc-ink);font-size:14px;font-weight:600}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.facts h3{font-size:15px;color:var(--soft);font-weight:500;margin-bottom:8px}
+.facts ul{margin:0;padding-left:18px}.facts li{margin-bottom:4px}
+.dark{background:var(--ink);color:var(--bg)}.dark .soft{color:color-mix(in srgb,var(--bg) 70%,var(--ink))}
+.pgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.pcard{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .15s}
+.pcard:hover{transform:translateY(-3px);border-color:var(--acc)}
+.pcard .ph{aspect-ratio:4/3;background:#fff;overflow:hidden}.pcard .ph img{width:100%;height:100%;object-fit:cover}
+.pcard .ph.fit img{object-fit:contain;padding:10px}
+.pcard.big{grid-column:span 2;grid-row:span 2}.pcard.big .ph{aspect-ratio:auto;flex:1}.pcard.big img{object-fit:contain!important}
+.pcard div.t{padding:16px}.pcard small{color:var(--acc-ink);font-weight:600;font-size:13px}.pcard h3{margin:4px 0 6px;font-size:18px}.pcard p{font-size:14.5px;color:var(--soft);margin:0}
+@media(max-width:900px){.pcard.big{grid-row:auto}.pcard.big .ph{aspect-ratio:16/10}.hero{grid-template-columns:1fr}.portrait{max-width:420px;aspect-ratio:1/1}.story,.facts{grid-template-columns:1fr 1fr}.pgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.story,.facts,.pgrid{grid-template-columns:1fr}.pcard.big{grid-column:auto}}
+</style>
+<section id="v-home" class="view">
+  <div class="band"><div class="wrap hero">
+    <div>
+      <p class="soft" style="margin-bottom:10px">Mechanical engineering · American University of Beirut</p>
+      <h1>I design machines, then test whether my models were right.</h1>
+      <p class="lede">I'm a final-year mechanical engineering student at AUB. My work sits where mechanical design meets control: a camera arm for a quadruped inspection robot, a balancing robot I took from a single input to two, and products built around what users actually told us. I'm heading to graduate school in control theory, with the long-term goal of teaching.</p>
+      <ul class="tags"><li>Mechanical design</li><li>Dynamics &amp; control</li><li>Robotics</li><li>Human-centred design</li></ul>
+      <div class="btns">
+        <a class="btn or" href="#fyp">See my final year project</a>
+        <a class="btn alt" href="#projects">Browse projects</a>
+      </div>
+    </div>
+    <figure class="portrait" style="margin:0"><img src="img/me.jpg" alt="Mohamed Mahdi Tarhini standing in front of the Ray R. Irani Oxy Engineering Complex at AUB"><figcaption>Irani Oxy Engineering Complex, AUB</figcaption></figure>
+  </div></div>
+
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <h2>The thread through my work</h2>
+    <p class="soft">Across very different projects, the same lesson kept coming back. Here is how this site is organised around it.</p>
+    <div class="story">
+      <div class="card"><h3><b>Who I am</b></h3><p>An engineer who likes to reason from a model, with physics, equations and a simulation, before cutting material. I'm comfortable in CAD and in code, and I enjoy the part where the two have to agree.</p></div>
+      <div class="card"><h3><b>What I learned</b></h3><p>A model is a hypothesis. My robot's motors were weaker than designed, users didn't want the feature we expected, and recycled wood had an unknown history. Each time, the fix was a method that let me correct course without guessing.</p></div>
+      <div class="card"><h3><b>Where I'm heading</b></h3><p>Graduate study in control theory, then lecturing. I want to help the next students learn from what we got wrong as well as what worked. <a href="#growth">Read more</a></p></div>
+    </div>
+  </div></div>
+
+  <div class="band dark"><div class="wrap">
+    <h2>Selected work</h2>
+    <p class="soft">One final year project and four course projects, from fall 2025 to fall 2026.</p>
+    <div class="pgrid" style="margin-top:22px">
+      <a class="pcard big" href="#fyp"><div class="ph"><img src="img/fyp-pose-a.jpg" alt="Camera arm rendered on the Unitree Go2 quadruped" style="object-fit:contain;background:#fff"></div><div class="t"><small>MECH 501/502 · Final year project</small><h3>Quadruped mobile manipulator for construction inspection</h3><p>A 2.38 kg, 3-DOF camera arm that gives a Unitree Go2 robot dog views its body camera can't reach.</p></div></a>
+      <a class="pcard" href="#mech653"><div class="ph"><img src="img/m653-robot.jpg" alt="Two-wheeled self-balancing robot"></div><div class="t"><small>MECH 653</small><h3>MIMO self-balancing robot</h3><p>Balance, speed and heading control, tested on a ramp under one wheel.</p></div></a>
+      <a class="pcard" href="#mech525"><div class="ph"><img src="img/varia-poster.jpg" alt="Varia app screen from the product ad" style="object-position:50% 30%"></div><div class="t"><small>MECH 525</small><h3>Varia temperature-control cup</h3><p>From a 50-person survey to a docked heating and cooling cup.</p></div></a>
+      <a class="pcard" href="#mech420"><div class="ph"><img src="img/m420-proto.jpg" alt="Compact elevator prototype" style="object-position:50% 25%"></div><div class="t"><small>MECH 420</small><h3>Compact elevator</h3><p>Lifts 1 kg through 65 cm, built almost entirely from recycled parts.</p></div></a>
+      <a class="pcard" href="#ards060c"><div class="ph"><img src="img/tam-v3.jpg" alt="Open customization kit box" style="object-position:50% 40%"></div><div class="t"><small>ARDS 060C</small><h3>Run Your Way</h3><p>A customisation kit for upcycled running gear, shaped by 18 runner interviews.</p></div></a>
+    </div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>Education and skills</h2>
+    <div class="facts" style="margin-top:20px">
+      <div class="card"><h3>Education</h3><p style="margin:0"><b>Bachelor of Engineering, Mechanical Engineering</b><br>American University of Beirut, Maroun Semaan Faculty of Engineering and Architecture<br><span class="soft">Final year, 2026–2027</span></p></div>
+      <div class="card"><h3>Programming</h3><ul><li>Python</li><li>C / C++</li><li>RISC-V assembly</li><li>MATLAB with YALMIP and SDPT3</li><li>Linux Bash (basic)</li></ul></div>
+      <div class="card"><h3>Engineering software</h3><ul><li>SolidWorks</li><li>Simulink</li><li>Arduino IDE</li><li>AutoCAD (beginner)</li><li>Claude Code CLI and prompt engineering</li></ul></div>
+      <div class="card"><h3>Languages</h3><ul><li>Arabic</li><li>English</li><li>Hebrew (basic)</li></ul></div>
+    </div>
+    <div class="card" style="margin-top:16px"><h3 style="font-size:15px;color:var(--soft);font-weight:500">Internship</h3><p style="margin:0">I haven't completed an engineering internship yet. The internship prerequisite was waived for my final year project, so this portfolio draws on my FYP and course projects instead.</p></div>
+  </div></div>
+</section>
+
+<!-- ================= shared section styles ================= -->
+<style>
+.ph-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.ph-head .pic{background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.ph-head .pic img{width:100%;max-height:520px;object-fit:contain}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;font-size:15px;margin:18px 0 0}
+.meta dt{color:var(--soft)}.meta dd{margin:0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:20px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.kpi b{display:block;font-size:clamp(30px,3.4vw,42px);font-weight:600;line-height:1;letter-spacing:-.02em}
+.kpi b em{font-style:normal;color:var(--acc-ink)}
+.kpi span{display:block;font-size:14px;color:var(--soft);margin-top:8px}
+.bar{height:6px;background:var(--line);border-radius:6px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+figure{margin:0}figure.f{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+figure.f .im{background:#fff;display:flex;align-items:center;justify-content:center;flex:1}
+figure.f img{cursor:zoom-in;max-height:420px;object-fit:contain;width:100%}
+figure.f figcaption{font-size:14px;color:var(--soft);padding:10px 14px;border-top:1px solid var(--line)}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.steps li{display:grid;grid-template-columns:120px 1fr;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.steps li b{font-weight:600}.steps li.pick{border-color:var(--acc);box-shadow:inset 4px 0 0 var(--acc)}
+.refl{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,36px)}
+.refl h3{margin-top:1.2em}.refl h3:first-of-type{margin-top:0}
+.qa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 32px}
+.qa div h3{color:var(--acc-ink);font-size:16px;margin:0 0 6px}
+.docs{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.crumb{font-size:14px;color:var(--soft);margin-bottom:14px}.crumb a{color:var(--soft)}
+.pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px;margin-top:8px}
+.pn a{color:var(--ink);text-decoration:none;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+.pn a span{color:var(--soft);font-weight:400;margin:0 6px}
+.note{font-size:14px;color:var(--soft)}
+.matrix{display:grid;gap:8px;margin-top:8px}
+.matrix div{display:grid;grid-template-columns:minmax(0,190px) 1fr 44px;gap:12px;align-items:center;font-size:15px}
+.matrix .tr{height:14px;background:var(--line);border-radius:7px;overflow:hidden}.matrix .tr i{display:block;height:100%;background:var(--soft)}
+.matrix .win .tr i{background:var(--acc)}.matrix .win{font-weight:600}
+@media(max-width:900px){.ph-head,.two,.qa{grid-template-columns:1fr}.three{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.three{grid-template-columns:1fr}.steps li{grid-template-columns:1fr;gap:4px}.matrix div{grid-template-columns:1fr 44px}.matrix .tr{grid-column:1/-1;order:3}}
+</style>
+
+<!-- ================= FYP ================= -->
+<section id="v-fyp" class="view" hidden>
+  <div class="band"><div class="wrap ph-head">
+    <div>
+      <p class="soft" style="margin-bottom:10px">MECH 501/502 Final Year Project · 2026–2027 · in progress</p>
+      <h1>A camera arm that lets a robot dog see what its body can't</h1>
+      <p>Quadruped robots can walk a construction site, climb stairs and step over cables, but their cameras only see from the body. Ceilings, the space behind a barrier and the inside of a recess stay hidden from every safe stance. Our team is adding a lightweight camera manipulator to a Unitree Go2 and building an inspection pipeline. The pipeline locates the robot in the building information model (BIM), chooses viewpoints, analyses images with a vision-language model, and links each observation to its BIM element.</p>
+      <dl class="meta">
+        <dt>Team</dt><dd>Houssam Assaad, Farid Bolbol, Mohamed Mahdi Tarhini (ME); Amjad Khaddaj (EE)</dd>
+        <dt>Advisor</dt><dd>Dr. Hussein Hussein, Department of Mechanical Engineering</dd>
+        <dt>My part</dt><dd>The camera manipulator, with Farid Bolbol: concepts, design iterations, CAD and analysis</dd>
+        <dt>Status</dt><dd>Fall: design complete, ready to build. Spring: print, assemble, bench-test, integrate on the Go2.</dd>
+      </dl>
+      <div class="docs"><a class="btn" href="files/FYP-Fall-Final-Report.pdf" target="_blank" rel="noopener">Fall final report (PDF, 87 pages)</a></div>
+    </div>
+    <div class="pic"><img src="img/fyp-hero.jpg" alt="Design E camera arm mounted on the Unitree Go2, three-quarter view"></div>
+  </div></div>
+
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <h2>Highlights</h2>
+    <p class="soft">Where Design E stands against the requirements we set, from the CAD model and analysis. Hardware tests follow in the spring.</p>
+    <div class="kpis">
+      <div class="kpi"><b>2.38 <em>kg</em></b><span>Arm mass including battery, against a 6 kg limit</span><div class="bar"><i style="width:40%"></i></div></div>
+      <div class="kpi"><b>0.51 <em>m</em></b><span>Reach from the shoulder (requirement: 0.5 m). The camera rises up to 0.65 m above the mount.</span></div>
+      <div class="kpi"><b>≈$238</b><span>Priced parts, against a USD 1,500 budget, all sourced locally in Lebanon</span><div class="bar"><i style="width:16%"></i></div></div>
+      <div class="kpi"><b>19<em>%</em></b><span>Peak shoulder-servo load over a 26 s inspection cycle, as a share of its limit</span><div class="bar"><i style="width:19%"></i></div></div>
+      <div class="kpi"><b>6</b><span>Design iterations in one semester, each one checked automatically the same day</span></div>
+      <div class="kpi"><b>−67<em>%</em></b><span>Walking distance when the team's memory layer avoids a known barrier (simulation, inspection pipeline)</span></div>
+    </div>
+  </div></div>
+
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <h2>How the design got here</h2>
+    <p class="soft">Three requirements pulled against each other: more reach means a longer arm, and a longer arm shifts the centre of mass and raises joint torques on a 15 kg robot. Each iteration was triggered by an analysis result, advisor feedback or what we could buy in Lebanon.</p>
+    <ol class="steps" style="margin-top:18px">
+      <li><b>Mast · 26 Oct</b><span>Yaw–pitch servos with a 159 mm lead-screw telescope. It can raise the camera, but it can't look behind an obstacle, and the parts had to be imported.</span></li>
+      <li><b>A · 5 Nov</b><span>Quasi-direct-drive motors at the shoulder. Rejected because of the cost, the imports and the 24 V supply it needed.</span></li>
+      <li><b>B · 6 Nov</b><span>Hobby servos in the joints. The elbow servo sat out at the tip, so the advisor asked for servos near the base and a drive like the Go2's own calf joint.</span></li>
+      <li><b>C · 12 Nov</b><span>All servos at the base, with the elbow driven through a parallelogram push rod. Next, the advisor asked for encoders and a build-ready, locally sourced design.</span></li>
+      <li><b>D · 27 Nov</b><span>Lazy Susan yaw bearing, 1.5:1 anti-backlash gear, elbow encoder and a stow cradle with a magnet catch.</span></li>
+      <li class="pick"><b>E · 1 Dec</b><span><b>Selected.</b> A stronger shoulder servo, Raspberry Pi Camera 3 with a Pi Zero 2 W, its own 3S battery with a main switch as the emergency stop, and parts split to fit a 220 mm print bed.</span></li>
+    </ol>
+  </div></div>
+
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <h2>Evidence</h2>
+    <p class="soft">Select any image to enlarge it.</p>
+    <div class="gal" style="margin-top:16px">
+      <figure class="f"><div class="im"><img src="img/fyp-pose-a.jpg" alt="Arm on the Go2 with forearm level"></div><figcaption>Design E on the Go2 expansion dock: forearm level, camera ahead of the turret.</figcaption></figure>
+      <figure class="f"><div class="im"><img src="img/fyp-pose-c.jpg" alt="Arm on the Go2 with upper arm raised"></div><figcaption>Upper arm raised: the highest camera point, for ceiling elements.</figcaption></figure>
+      <figure class="f"><div class="im"><img src="img/fyp-arm-stow.jpg" alt="Arm stowed on its cradle"></div><figcaption>Stowed on the cradle, with the servos off, for walking.</figcaption></figure>
+      <figure class="f"><div class="im"><img src="img/fyp-gear.jpg" alt="J3 gear stage CAD"></div><figcaption>Elbow drive: a 24-tooth pinion turns a split 36-tooth scissor gear to take up backlash.</figcaption></figure>
+    </div>
+    <div class="two" style="margin-top:14px">
+      <figure class="f"><div class="im"><img src="img/fyp-workspace.jpg" alt="Reachable camera-centre positions plot"></div><figcaption>Reachable camera positions in the arm's vertical plane, from the kinematics and the push-rod limits.</figcaption></figure>
+      <figure class="f"><div class="im"><img src="img/fyp-concepts.jpg" alt="Five candidate camera-positioning architectures"></div><figcaption>Five camera-positioning architectures we compared, from a fixed camera to a full arm. Concept illustrations generated with ChatGPT, as stated in the report.</figcaption></figure>
+    </div>
+    <figure class="f" style="margin-top:14px"><div class="im"><img src="img/fyp-torque.jpg" alt="Holding torque maps of the J2 and J3 servos"></div><figcaption>Holding torque over the whole workspace (Pinocchio rigid-body model). Thanks to the parallelogram, shoulder torque depends only on the shoulder angle and elbow torque only on the forearm angle.</figcaption></figure>
+    <div class="two" style="margin-top:14px">
+      <figure class="f"><div class="im"><img src="img/fyp-bim.jpg" alt="IFC house model and the Gazebo world generated from it"></div><figcaption>Inspection pipeline (Houssam and Amjad): the IFC sample house and the Gazebo world generated from the same file.</figcaption></figure>
+      <figure class="f"><div class="im"><img src="img/fyp-memory.jpg" alt="RViz views of memory experiment"></div><figcaption>Memory layer: the robot remembers site objects that aren't in the BIM and plans around them on its next mission.</figcaption></figure>
+    </div>
+  </div></div>
+
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <div class="refl">
+      <h2>Reflection</h2>
+      <div class="qa">
+        <div><h3>What I learned</h3><p>Analysis changed the design before any part was printed. Walking loads from a public Go2 dataset showed the shoulder servo would pass its stall torque on rocky ground, so the arm now stows with its servos off. Gravity alone didn't keep the stowed arm down (it lifted off 1.22% of the time), so we added a magnet catch. A 179 g gimbal camera looked like the obvious choice until the torque model showed that, on an arm that pauses before each photo, its stabilisation costs more than it gives back. The 52.6 g Pi camera won.</p></div>
+        <div><h3>Connections to my courses</h3><p>Dynamics gave us the equations of motion that Pinocchio solves with the recursive Newton–Euler method. Machine design gave us the Lewis bending stress on the printed pinion: 3.0 MPa at the working torque and 41.9 MPa at stall, which is why the servo torque is capped in software. Mechanisms gave us the transmission-angle limit of the push rod. My control course shaped the safety layer: a control rate of at least 20 Hz, software joint limits and a hardware emergency stop.</p></div>
+        <div><h3>Other perspectives</h3><p>Our advisor's questions started two of the six iterations: first asking for servos near the base like the Go2's calf joint, then for encoders and a locally sourced design. Working beside the inspection-pipeline pair taught me to design to an interface: a shared map and viewpoint requests. Thinking about end users added constraints that weren't in the original brief. Falls, slips and trips caused about 36% of fatal injuries among US construction workers in 2024, which is why a robot should go where people shouldn't. Faces are blurred before any image leaves the lab.</p></div>
+        <div><h3>What I'd do differently</h3><p>Several of our numbers are still assumptions that only hardware can check. The servo limits of 40% and 70% of stall torque were our own choice, the walking data came from a robot without an arm, and the gear-stress formula ignores how 3D-printed parts behave differently in each direction. The spring plan has bench and robot tests for these (T3 for torque and heat, T6 for stowing while walking) before the arm goes near the robot. I've learned to write those tests down at the moment I make the assumption.</p></div>
+      </div>
+    </div>
+    <nav class="pn" aria-label="Pages"><a href="#home"><span>←</span>Home</a><a href="#projects">Projects<span>→</span></a></nav>
+  </div></div>
+</section>
+
+<!-- ================= PROJECTS INDEX ================= -->
+<section id="v-projects" class="view" hidden>
+  <div class="band"><div class="wrap">
+    <h1>Projects</h1>
+    <p class="soft" style="font-size:19px;max-width:40em">Four course projects, from a recycled-wood elevator in my third year to control and product design in my fourth. Each page has the evidence and a short reflection on what I took from it.</p>
+    <div class="pgrid" style="margin-top:28px">
+      <a class="pcard" href="#mech653"><div class="ph"><img src="img/m653-robot.jpg" alt="Two-wheeled self-balancing robot"></div><div class="t"><small>MECH 653 · System Analysis and Design · Fall 2026</small><h3>MIMO self-balancing robot</h3><p>Two inputs, three outputs, two Kalman filters and a ramp under one wheel.</p></div></a>
+      <a class="pcard" href="#mech525"><div class="ph"><img src="img/varia-poster.jpg" alt="Varia app screen" style="object-position:50% 30%"></div><div class="t"><small>MECH 525 · Product Design and Development · Fall 2026</small><h3>Varia temperature-control cup</h3><p>Survey-led product development, from opportunity to prototype and ad.</p></div></a>
+      <a class="pcard" href="#ards060c"><div class="ph"><img src="img/tam-v3.jpg" alt="Customization kit" style="object-position:50% 40%"></div><div class="t"><small>ARDS 060C · Human-Centered Design · Fall 2026</small><h3>Run Your Way</h3><p>Interviews, four prototype iterations and testing with runners.</p></div></a>
+      <a class="pcard" href="#mech420"><div class="ph"><img src="img/m420-proto.jpg" alt="Elevator prototype" style="object-position:50% 25%"></div><div class="t"><small>MECH 420 · Fall 2025</small><h3>Compact elevator</h3><p>A 1 kg, 65 cm lift built with conservative margins from reclaimed materials.</p></div></a>
+    </div>
+  </div></div>
+</section>
+
+<!-- ================= MECH 653 ================= -->
+<section id="v-mech653" class="view" hidden>
+  <div class="band"><div class="wrap ph-head">
+    <div>
+      <p class="crumb"><a href="#projects">Projects</a> / MECH 653</p>
+      <h1>Teaching a balancing robot to steer</h1>
+      <p>We took a two-wheeled robot that could only balance and drove its left and right motors separately. That made it a two-input, three-output system that balances while tracking forward speed and heading. The real test was a 10 cm, 15° ramp under one wheel. That ramp pushes on the pitch loop and twists the yaw loop at the same time.</p>
+      <dl class="meta">
+        <dt>Course</dt><dd>MECH 653 System Analysis and Design, Dr. Naseem Daher</dd>
+        <dt>Team</dt><dd>Farid Bolbol, Houssam Assaad, Mohamed Mahdi Tarhini</dd>
+        <dt>Hardware</dt><dd>ESP32-S3 running at 500 Hz, MPU6050 IMU, geared DC motors with Hall encoders</dd>
+      </dl>
+      <div class="docs"><a class="btn" href="files/MECH653-MIMO-Balancing-Robot.pdf" target="_blank" rel="noopener">Final report (PDF)</a></div>
+    </div>
+    <div class="pic"><img src="img/m653-robot.jpg" alt="The two-wheeled robot as tested"></div>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <h2>What we built, and what the robot told us</h2>
+    <div class="three" style="margin-top:16px">
+      <div class="card"><h3>Analysis set the structure</h3><p style="margin:0">Using the sum and the difference of the motor voltages as inputs split the six-state model into two decoupled loops (the relative gain array is exactly the identity). With a single common voltage the robot couldn't steer at all: the controllability rank was 4, not 6. A right-half-plane zero at +7.08 s⁻¹ explains why every speed change starts in the wrong direction.</p></div>
+      <div class="card"><h3>Estimating the disturbance</h3><p style="margin:0">Two steady-state Kalman filters estimate the states plus a force on the pitch loop and a twisting moment on the yaw loop. On the ramp the filter measured −0.18 N·m against the −0.15 N·m I had predicted by hand, with the right sign and timing. The integrators then supplied the correcting voltage.</p></div>
+      <div class="card"><h3>When reality disagreed</h3><p style="margin:0">On the robot, the actuator was only about 0.5 to 0.8 times as strong as designed, and lowering the gains made it worse. Instead of tuning by trial and error, we re-placed the poles against 12 plant variants. Tilt recovery (0.46–0.93 s) and heading tracking (6.2–8.4% overshoot) then passed.</p></div>
+    </div>
+    <div class="two" style="margin-top:16px">
+      <figure class="f"><div class="im"><img src="img/m653-loop.jpg" alt="Control loop and state estimates on the ramp"></div><figcaption>The 2 ms control loop, beside the tilt, speed and heading estimates over the ramp.</figcaption></figure>
+      <figure class="f"><div class="im"><img src="img/m653-yaw.jpg" alt="Yaw response on the ramp"></div><figcaption>Yaw on the ramp: the ramp wheel gets more voltage going up and less coming down, and the moment estimate appears only while that wheel is on a slope.</figcaption></figure>
+    </div>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <div class="refl"><h2>Reflection</h2><div class="qa">
+      <div><h3>What I learned</h3><p>Pole placement earned its place not on paper but when the robot misbehaved. Each pole was tied to a specification, so we knew which ones to move and why. The most honest result was a limitation: the wheel encoders said the heading held within 1°, but the gyro showed a real 5° veer. A wheel on a slope rolls further than the floor distance it covers, so the encoders report a turn that never happened. No amount of control fixes a sensor that can't see the error.</p></div>
+      <div><h3>Connections</h3><p>This is where state-space theory from the course (controllability, observability, the internal model principle and the separation principle) met C code running every 2 ms. It connects directly to my research on LMI-based control, where the question is how to stay robust to exactly this kind of plant mismatch.</p></div>
+      <div><h3>Applied elsewhere</h3><p>The same caution shapes my FYP arm. Knowing that a real actuator can be weaker than its datasheet, we cap every servo at a fraction of its stall torque and plan a bench test to measure the real margin before trusting the model.</p></div>
+      <div><h3>Next time</h3><p>We ran 3 to 9 repetitions per condition instead of the planned 10, and our path-following result is checked only against the robot's own estimate. An external reference such as motion capture is the obvious next step.</p></div>
+    </div></div>
+    <nav class="pn" aria-label="Pages"><a href="#projects"><span>←</span>All projects</a><a href="#mech525">MECH 525 · Varia<span>→</span></a></nav>
+  </div></div>
+</section>
+
+<!-- ================= MECH 525 ================= -->
+<style>
+.vid{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.vid video{width:100%;border-radius:16px;background:#000;aspect-ratio:9/16}
+@media(max-width:700px){.vid{grid-template-columns:1fr}.vid video{max-width:320px}}
+</style>
+<section id="v-mech525" class="view" hidden>
+  <div class="band"><div class="wrap">
+    <p class="crumb"><a href="#projects">Projects</a> / MECH 525</p>
+    <div class="vid">
+      <video controls playsinline preload="metadata" poster="img/varia-poster.jpg" src="media/varia-ad.mp4" aria-label="Varia product advertisement, 30 seconds"></video>
+      <div>
+        <h1>Varia: a cup that gets your drink to the right temperature</h1>
+        <p>Hot drinks are served at 80–90 °C and stay too hot in an insulated tumbler. Iced drinks go watery. Varia is a cup with temperature sensing and prediction that docks onto a station for active heating and cooling. You pick a temperature from 5 to 60 °C in its web app. The 30-second ad was our pitch to students.</p>
+        <dl class="meta">
+          <dt>Course</dt><dd>MECH 525 Product Design and Development, Dr. Samir Mustapha</dd>
+          <dt>Team 8</dt><dd>Abed El Fattah Hamza, Christ El-Khoury, Daniel Haikal, Hind Mourad, Mohamed Mahdi Tarhini</dd>
+        </dl>
+        <div class="kpis" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">
+          <div class="kpi"><b>50</b><span>Survey responses, 78% from university students</span></div>
+          <div class="kpi"><b>72<em>%</em></b><span>Had burned their mouth on a drink in the past month</span></div>
+          <div class="kpi"><b>$60</b><span>The most 88% of respondents would pay</span></div>
+        </div>
+        <div class="docs"><a class="btn" href="files/MECH525-Varia-report-draft.pdf" target="_blank" rel="noopener">Group report, latest draft (PDF)</a></div>
+      </div>
+    </div>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap two">
+    <div>
+      <h2>Choosing the architecture</h2>
+      <p>We generated 15 concepts and grouped them into five complete products. The decision matrix only allowed products that could both heat and chill.</p>
+      <div class="matrix" role="list">
+        <div class="win" role="listitem"><span>B · Cup + heating/cooling dock</span><span class="tr"><i style="width:69%"></i></span><span>3.45</span></div>
+        <div role="listitem"><span>E · Heating-only cup</span><span class="tr"><i style="width:68%"></i></span><span>3.40</span></div>
+        <div role="listitem"><span>C · Thermal storage packs</span><span class="tr"><i style="width:58%"></i></span><span>2.90</span></div>
+        <div role="listitem"><span>D · Enhanced ambient cooling</span><span class="tr"><i style="width:57%"></i></span><span>2.85</span></div>
+        <div role="listitem"><span>A · Standalone active cup</span><span class="tr"><i style="width:47%"></i></span><span>2.35</span></div>
+      </div>
+      <p class="note" style="margin-top:12px">Weighted scores out of 5. C, D and E fail the hot-and-cold requirement.</p>
+      <p>The prototype uses a 500 mL vacuum cup, an FSR-402 force sensor under a silicone membrane to estimate how much liquid is left, thermistors read by an ESP32-C3, and a Peltier module in the dock with a fan-cooled heat sink. We wrote a 21-test plan based on the IEC 60335 appliance-safety standard.</p>
+    </div>
+    <div class="gal" style="grid-template-columns:1fr 1fr;align-content:start">
+      <figure class="f"><div class="im"><img src="img/m525-cup.jpg" alt="Selected smart cup design CAD" style="padding:12px"></div><figcaption>Selected design</figcaption></figure>
+      <figure class="f"><div class="im"><img src="img/m525-section.jpg" alt="Cross section of the selected design" style="padding:12px"></div><figcaption>Cross-section, with the copper sleeve for heat transfer at the dock</figcaption></figure>
+    </div>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <div class="refl"><h2>Reflection</h2><div class="qa">
+      <div><h3>What I learned</h3><p>The survey overruled our engineering instincts. We picked this opportunity for rapid cooling, but users ranked it 14th of 16 needs. Not leaking, being easy to clean and simple controls came first. The product had to be a good cup before it could be a smart one. We kept cooling because 92% of people wait or blow on a hot drink, which suggested a need people have adapted to rather than one they ask for.</p></div>
+      <div><h3>Honest decisions</h3><p>A sensitivity check showed that if cost weighs more, the heating-only cup wins. We wrote that into the report instead of hiding it, because our recommendation depends on keeping cooling as a goal. That's a habit I want to keep: say what your conclusion rests on.</p></div>
+      <div><h3>Other perspectives</h3><p>Reviews of the Ember mug told us about batteries failing after a year, something no survey respondent would think to mention. That's why durability stayed in our needs list. The ad forced a different skill: explaining the product to students in 30 seconds without a single equation.</p></div>
+      <div><h3>Applied elsewhere</h3><p>The trade-off tables here (protect the high-weight metric, relax the low-weight one) are the same reasoning we used in the FYP decision matrix. The "user first" lesson connects directly to the Run Your Way kit.</p></div>
+    </div></div>
+    <nav class="pn" aria-label="Pages"><a href="#mech653"><span>←</span>MECH 653</a><a href="#ards060c">ARDS 060C · Run Your Way<span>→</span></a></nav>
+  </div></div>
+</section>
+
+<!-- ================= ARDS 060C ================= -->
+<section id="v-ards060c" class="view" hidden>
+  <div class="band"><div class="wrap ph-head">
+    <div>
+      <p class="crumb"><a href="#projects">Projects</a> / ARDS 060C</p>
+      <h1>Run Your Way: making running gear less of a barrier</h1>
+      <p>We started from the assumption that running is about appearances, and interviewed 18 runners to test it. They ranged from newcomers of three to six months to athletes, professionals, solo runners and people who had joined or left a run club. One remark broke the pattern: <i>"Running can be expensive."</i> For some people, gear is what keeps them from starting.</p>
+      <dl class="meta">
+        <dt>Course</dt><dd>ARDS 060C Human-Centered Design</dd>
+        <dt>Team</dt><dd>Aya El-Ayache, Mohamed Mahdi Tarhini, Tamer Abo Omar</dd>
+        <dt>Outcome</dt><dd>A customisation kit for existing or upcycled running gear: choose, explore materials, customise</dd>
+      </dl>
+    </div>
+    <div class="pic" style="background:var(--card)"><img src="img/tam-research.jpg" alt="Slide summarising runner interview patterns"></div>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <h2>How the question changed</h2>
+    <ol class="steps" style="margin-top:14px">
+      <li><b>Start</b><span>What motivates a runner to commit to running? Gear, a club community and friends came up again and again.</span></li>
+      <li><b>Reframe</b><span>How might we make running gear more accessible and affordable? We explored four directions: turn any shoes into running shoes, upcycle gear, create a running currency, and customise gear.</span></li>
+      <li class="pick"><b>Final</b><span>How might we help runners customise upcycled running gear?</span></li>
+    </ol>
+    <h2 style="margin-top:36px">Four prototypes, each tested with runners</h2>
+    <div class="gal" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-top:14px">
+      <figure class="f"><div class="im"><img src="img/tam-v0.jpg" alt="Early kit prototype, yellow cover"></div><figcaption>V0: users couldn't tell where to open it, and the tools felt limiting</figcaption></figure>
+      <figure class="f"><div class="im"><img src="img/tam-fold.jpg" alt="Fold-out kit prototype"></div><figcaption>V1: still unclear what most items were for</figcaption></figure>
+      <figure class="f"><div class="im"><img src="img/tam-v2.jpg" alt="Box kit prototype, closed"></div><figcaption>V2: runners asked for stickers and safety items such as neon bracelets</figcaption></figure>
+      <figure class="f"><div class="im"><img src="img/tam-v3.jpg" alt="Final kit open"></div><figcaption>V3: feedback asked for stickers, glue and faster pre-run tools</figcaption></figure>
+      <figure class="f"><div class="im"><img src="img/tam-shirts.jpg" alt="Customised running shirts at a race"></div><figcaption>Customised gear at a race</figcaption></figure>
+    </div>
+    <p class="note" style="margin-top:10px">With V2, all 4 runners we interviewed said they would use and customise upcycled running gear. The question then shifted from whether to how and when.</p>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <div class="refl"><h2>Reflection</h2><div class="qa">
+      <div><h3>What I learned</h3><p>As an engineer, I'm used to a design being right when the analysis says so. Here, a prototype was right only when a stranger could use it without us explaining it. V0 failed at the most basic level, because people didn't know where to open it. That's a lesson about affordances that no equation would have given me.</p></div>
+      <div><h3>Other perspectives</h3><p>The project changed direction because of one runner's comment. I learned to listen for the remark that breaks the pattern instead of the one that confirms it.</p></div>
+      <div><h3>Connections</h3><p>Human-centred methods (interviews, "how might we" questions, fast cheap prototypes) complemented the quantitative survey in MECH 525. Together they gave me two ways to hear users: in numbers and in their own words.</p></div>
+      <div><h3>Towards teaching</h3><p>Designing a kit someone can understand without being told is close to designing a lecture. If students can't find where to open it, the problem is the design, not the students.</p></div>
+    </div></div>
+    <nav class="pn" aria-label="Pages"><a href="#mech525"><span>←</span>MECH 525</a><a href="#mech420">MECH 420 · Elevator<span>→</span></a></nav>
+  </div></div>
+</section>
+
+<!-- ================= MECH 420 ================= -->
+<section id="v-mech420" class="view" hidden>
+  <div class="band"><div class="wrap ph-head">
+    <div>
+      <p class="crumb"><a href="#projects">Projects</a> / MECH 420</p>
+      <h1>A compact elevator built from what was already there</h1>
+      <p>Our brief was to lift a 1 kg payload through 65 cm with smooth, guided motion and without running the motor near stall. We added our own constraint: use recycled materials wherever possible. Apart from the pulley, every part (the reclaimed wood frame, motor, wiring, cable and hardware) came from earlier academic projects.</p>
+      <dl class="meta">
+        <dt>Course</dt><dd>MECH 420, December 2025</dd>
+        <dt>Team</dt><dd>Louay Beayni, Reina Chmayssany, Mohamed Mahdi Tarhini, Sophie Nasr</dd>
+      </dl>
+      <div class="kpis" style="grid-template-columns:repeat(auto-fit,minmax(140px,1fr))">
+        <div class="kpi"><b>0.37</b><span>N·m ideal torque (9.81 N × 37.8 mm pulley radius)</span></div>
+        <div class="kpi"><b>≈1.0</b><span>N·m design torque, with a safety factor of 2–3</span></div>
+        <div class="kpi"><b>2.74</b><span>Pulley turns for the full 65 cm lift</span></div>
+      </div>
+      <div class="docs"><a class="btn" href="files/MECH420-Compact-Elevator.pdf" target="_blank" rel="noopener">Project report (PDF)</a></div>
+    </div>
+    <div class="gal" style="grid-template-columns:1.3fr 1fr">
+      <figure class="f"><div class="im"><img src="img/m420-proto.jpg" alt="Assembled elevator prototype"></div><figcaption>Assembled prototype</figcaption></figure>
+      <figure class="f"><div class="im"><img src="img/m420-cad.jpg" alt="CAD model of the elevator frame"></div><figcaption>CAD overview</figcaption></figure>
+    </div>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <div class="refl"><h2>Reflection</h2><div class="qa">
+      <div><h3>What I learned</h3><p>Sustainability wasn't a label we added at the end. It changed the geometry. Because we didn't know the history of the reclaimed wood, we sized members conservatively and designed for about 2.7 times the ideal torque. A margin is how you pay for uncertainty.</p></div>
+      <div><h3>Growth since</h3><p>Looking back from my fourth year, this design leaned on one large safety factor where I would now try to measure the uncertainty. In the FYP, instead of one blanket factor, each servo has an explicit holding and moving limit and a planned test to check it.</p></div>
+      <div><h3>Applied elsewhere</h3><p>Working with what's available returned in the FYP as a hard constraint: imports to Lebanon are slow and uncertain, so we designed around locally sold servos, bearings and 3D-printed parts.</p></div>
+      <div><h3>Teamwork</h3><p>Reusing parts meant a lot of iterative fitting by hand. That taught our team to keep assembly simple and easy to inspect, and to agree on interfaces early.</p></div>
+    </div></div>
+    <nav class="pn" aria-label="Pages"><a href="#ards060c"><span>←</span>ARDS 060C</a><a href="#growth">Growth &amp; direction<span>→</span></a></nav>
+  </div></div>
+</section>
+
+<!-- ================= GROWTH ================= -->
+<style>
+.tl{display:grid;gap:0;margin-top:20px;border-left:2px solid var(--line);padding-left:24px}
+.tl div{position:relative;padding-bottom:22px}
+.tl div::before{content:"";position:absolute;left:-31px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--acc)}
+.tl div:last-child::before{background:var(--acc)}
+.tl b{display:block}
+</style>
+<section id="v-growth" class="view" hidden>
+  <div class="band"><div class="wrap">
+    <h1>Growth and direction</h1>
+    <p class="soft" style="font-size:19px;max-width:40em">What these projects say about me as an engineer, where I fell short, and how I mean to use it.</p>
+    <div class="two" style="margin-top:28px">
+      <div class="refl">
+        <h3>Strengths, with evidence</h3>
+        <p><b>Reasoning from a model.</b> In the FYP, a single parametric definition generated the CAD, the mass properties and the dynamics model. That let us analyse six iterations the same day each one was made.</p>
+        <p><b>Correcting course with a method.</b> When the MECH 653 robot's actuator turned out weaker than designed, we re-placed the poles against 12 plant variants instead of tuning by feel.</p>
+        <p><b>Saying what a result rests on.</b> In MECH 525 we reported the weighting under which our own recommendation would lose.</p>
+      </div>
+      <div class="refl">
+        <h3>Challenges, with evidence</h3>
+        <p><b>Trusting numbers that hardware hasn't confirmed.</b> Our FYP servo limits and walking loads are still assumptions. I'm learning to write down the test that will check each one at the moment I make it.</p>
+        <p><b>Designing for people, not for engineers.</b> Our first Run Your Way kit failed because runners couldn't find where to open it.</p>
+        <p><b>Time and repetitions.</b> In MECH 653 we ran fewer test repetitions than planned, which weakens what we can claim.</p>
+      </div>
+    </div>
+  </div></div>
+
+  <div class="band dark"><div class="wrap two">
+    <div>
+      <h2>Lessons that carried over</h2>
+      <p class="soft">Specific places where one project changed how I approached the next.</p>
+    </div>
+    <div class="tl">
+      <div><b>Recycled materials → local sourcing</b><span class="soft">MECH 420's "work with what's there" became the FYP's design rule of locally sold servos and printed parts, because imports to Lebanon are unpredictable.</span></div>
+      <div><b>Safety factor → measured limits</b><span class="soft">One blanket factor in MECH 420 became separate holding and moving limits for each servo in the FYP, each with a bench test (T3).</span></div>
+      <div><b>Weak actuator → planned verification</b><span class="soft">MECH 653 showed that a real actuator can be much weaker than its model. In the FYP, the servo margins count as assumptions until the bench tests measure them.</span></div>
+      <div><b>Interviews ↔ surveys</b><span class="soft">The same semester taught me the same lesson twice. Runners struggling with V0 in ARDS 060C, and the MECH 525 survey ranking cooling 14th, both showed that users decide what matters, not the designer.</span></div>
+    </div>
+  </div></div>
+
+  <div class="band"><div class="wrap two" style="align-items:center">
+    <div>
+      <h2>Where I'm heading</h2>
+      <p>I want to go to graduate school in <b>control theory</b>. MECH 653 showed me how much depends on a controller that copes with a plant that isn't what you modelled. I've started down that path through undergraduate research with Dr. Abo Jaoude on LMI-based control of descriptor systems, using MATLAB with YALMIP and SDPT3.</p>
+      <p>Longer term, I want to <b>lecture</b>. Every project on this site has a section on what didn't work: a camera that cost too much torque, a robot that veered without its encoders noticing, a kit nobody could open. I'd like to help future students learn from those, so they start further ahead than we did.</p>
+      <div class="btns"><a class="btn alt" href="#fyp">Back to my final year project</a></div>
+    </div>
+    <div class="refl">
+      <h3>How I'll use this</h3>
+      <p><b>In graduate study:</b> keep treating models as hypotheses, and design the experiment that would prove them wrong.</p>
+      <p><b>In research:</b> report the conditions under which a result fails, as we did with the heading veer and the decision-matrix weights.</p>
+      <p style="margin:0"><b>In teaching:</b> design explanations the way we designed the kit, tested on the people who'll use them.</p>
+    </div>
+  </div></div>
+</section>
+
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);padding:28px max(5vw,16px);font-size:14px;color:var(--soft)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh}
+dialog::backdrop{background:rgba(10,10,12,.85)}
+dialog img{max-width:96vw;max-height:86vh;background:#fff;border-radius:10px}
+dialog button{margin-top:10px;min-height:44px;padding:8px 18px;border-radius:999px;border:0;background:#fff;color:#111;font:600 15px Geist,system-ui,sans-serif;cursor:pointer}
+</style>
+<footer><div class="wrap">
+  <span>Mohamed Mahdi Tarhini · Mechanical Engineering, American University of Beirut · FYP digital portfolio, 2026–2027</span>
+  <span>Team project work is credited to each team. This site was assembled with help from Claude (Anthropic) from my own reports and materials.</span>
+</div></footer>
+
+<dialog id="lb" aria-label="Enlarged image"><img id="lbimg" alt=""><div style="text-align:center"><button id="lbx" type="button">Close</button></div></dialog>
+
+<script>
+{
+  const views=[...document.querySelectorAll('.view')].map(v=>v.id.slice(2));
+  const navMap={mech653:'projects',mech525:'projects',mech420:'projects',ards060c:'projects'};
+  const titles={home:'',fyp:'Final year project',projects:'Projects',mech653:'MECH 653',mech525:'MECH 525 Varia',mech420:'MECH 420 Elevator',ards060c:'Run Your Way',growth:'Growth and direction'};
+  function show(){
+    const h=location.hash.slice(1);
+    const cur=views.includes(h)?h:'home';
+    for(const v of views)document.getElementById('v-'+v).hidden=v!==cur;
+    const top=navMap[cur]||cur;
+    for(const a of document.querySelectorAll('header nav a')){if(a.dataset.v===top)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
+    document.title='Mohamed Mahdi Tarhini'+(titles[cur]?' · '+titles[cur]:' portfolio');
+    for(const vid of document.querySelectorAll('video'))if(!vid.closest('#v-'+cur))vid.pause();
+    window.scrollTo(0,0);
+  }
+  addEventListener('hashchange',show);show();
+  const lb=document.getElementById('lb'),li=document.getElementById('lbimg');
+  document.addEventListener('click',e=>{
+    const im=e.target.closest('figure.f img');
+    if(!im)return;
+    li.src=im.src;li.alt=im.alt;
+    try{lb.showModal()}catch(_){}
+  });
+  document.getElementById('lbx').addEventListener('click',()=>lb.close());
+  lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+}
+</script>
+</body>
+</html>
