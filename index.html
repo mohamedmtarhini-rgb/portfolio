@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mohamed Mahdi Tarhini portfolio</title>
-<meta name="claude:search" content="A digital engineering portfolio for a final-year mechanical engineering student. Visitors move between pages for the final year project, four course projects, and a reflection on growth and future direction, with renders, photos, a product video and downloadable reports. Light aluminium-grey pages with black type and orange accents, in the style of a personal portfolio website.">
+<meta name="claude:search" content="A digital engineering portfolio for a final-year mechanical engineering student. Visitors move between pages for the final year project and four course projects, with renders, photos, a product video and downloadable reports. Light aluminium-grey pages with black type and orange accents, in the style of a personal portfolio website.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -40,7 +40,6 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
 <a href="#home" data-v="home">Home</a>
 <a href="#fyp" data-v="fyp">Final year project</a>
 <a href="#projects" data-v="projects">Projects</a>
-<a href="#growth" data-v="growth">Growth &amp; direction</a>
 </nav>
 </div></header>
 
@@ -79,9 +78,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
 <section id="v-home" class="view">
   <div class="band"><div class="wrap hero">
     <div>
-      <p class="soft" style="margin-bottom:10px">Mechanical engineering · American University of Beirut</p>
-      <h1>I design machines, then test whether my models were right.</h1>
-      <p class="lede">I'm a final-year mechanical engineering student at AUB. My work sits where mechanical design meets control: a camera arm for a quadruped inspection robot, a balancing robot I took from a single input to two, and products built around what users actually told us. I'm heading to graduate school in control theory, with the long-term goal of teaching.</p>
+      <h1>Mohamed Mahdi Tarhini</h1>
       <ul class="tags"><li>Mechanical design</li><li>Dynamics &amp; control</li><li>Robotics</li><li>Human-centred design</li></ul>
       <div class="btns">
         <a class="btn or" href="#fyp">See my final year project</a>
@@ -97,7 +94,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
     <div class="story">
       <div class="card"><h3><b>Who I am</b></h3><p>An engineer who likes to reason from a model, with physics, equations and a simulation, before cutting material. I'm comfortable in CAD and in code, and I enjoy the part where the two have to agree.</p></div>
       <div class="card"><h3><b>What I learned</b></h3><p>A model is a hypothesis. My robot's motors were weaker than designed, users didn't want the feature we expected, and recycled wood had an unknown history. Each time, the fix was a method that let me correct course without guessing.</p></div>
-      <div class="card"><h3><b>Where I'm heading</b></h3><p>Graduate study in control theory, then lecturing. I want to help the next students learn from what we got wrong as well as what worked. <a href="#growth">Read more</a></p></div>
+      <div class="card"><h3><b>Where I'm heading</b></h3><p>Graduate study in control theory, then lecturing. I want to help the next students learn from what we got wrong as well as what worked.</p></div>
     </div>
   </div></div>
 
@@ -197,19 +194,7 @@ figure.f figcaption{font-size:14px;color:var(--soft);padding:10px 14px;border-to
     </div>
   </div></div>
 
-  <div class="band" style="padding-top:0"><div class="wrap">
-    <h2>How the design got here</h2>
-    <p class="soft">Three requirements pulled against each other: more reach means a longer arm, and a longer arm shifts the centre of mass and raises joint torques on a 15 kg robot. Each iteration was triggered by an analysis result, advisor feedback or what we could buy in Lebanon.</p>
-    <ol class="steps" style="margin-top:18px">
-      <li><b>Mast · 26 Oct</b><span>Yaw–pitch servos with a 159 mm lead-screw telescope. It can raise the camera, but it can't look behind an obstacle, and the parts had to be imported.</span></li>
-      <li><b>A · 5 Nov</b><span>Quasi-direct-drive motors at the shoulder. Rejected because of the cost, the imports and the 24 V supply it needed.</span></li>
-      <li><b>B · 6 Nov</b><span>Hobby servos in the joints. The elbow servo sat out at the tip, so the advisor asked for servos near the base and a drive like the Go2's own calf joint.</span></li>
-      <li><b>C · 12 Nov</b><span>All servos at the base, with the elbow driven through a parallelogram push rod. Next, the advisor asked for encoders and a build-ready, locally sourced design.</span></li>
-      <li><b>D · 27 Nov</b><span>Lazy Susan yaw bearing, 1.5:1 anti-backlash gear, elbow encoder and a stow cradle with a magnet catch.</span></li>
-      <li class="pick"><b>E · 1 Dec</b><span><b>Selected.</b> A stronger shoulder servo, Raspberry Pi Camera 3 with a Pi Zero 2 W, its own 3S battery with a main switch as the emergency stop, and parts split to fit a 220 mm print bed.</span></li>
-    </ol>
-  </div></div>
-
+  
   <div class="band" style="padding-top:0"><div class="wrap">
     <h2>Evidence</h2>
     <p class="soft">Select any image to enlarge it.</p>
@@ -224,11 +209,7 @@ figure.f figcaption{font-size:14px;color:var(--soft);padding:10px 14px;border-to
       <figure class="f"><div class="im"><img src="img/fyp-concepts.jpg" alt="Five candidate camera-positioning architectures"></div><figcaption>Five camera-positioning architectures we compared, from a fixed camera to a full arm. Concept illustrations generated with ChatGPT, as stated in the report.</figcaption></figure>
     </div>
     <figure class="f" style="margin-top:14px"><div class="im"><img src="img/fyp-torque.jpg" alt="Holding torque maps of the J2 and J3 servos"></div><figcaption>Holding torque over the whole workspace (Pinocchio rigid-body model). Thanks to the parallelogram, shoulder torque depends only on the shoulder angle and elbow torque only on the forearm angle.</figcaption></figure>
-    <div class="two" style="margin-top:14px">
-      <figure class="f"><div class="im"><img src="img/fyp-bim.jpg" alt="IFC house model and the Gazebo world generated from it"></div><figcaption>Inspection pipeline (Houssam and Amjad): the IFC sample house and the Gazebo world generated from the same file.</figcaption></figure>
-      <figure class="f"><div class="im"><img src="img/fyp-memory.jpg" alt="RViz views of memory experiment"></div><figcaption>Memory layer: the robot remembers site objects that aren't in the BIM and plans around them on its next mission.</figcaption></figure>
-    </div>
-  </div></div>
+      </div></div>
 
   <div class="band" style="padding-top:0"><div class="wrap">
     <div class="refl">
@@ -427,66 +408,10 @@ figure.f figcaption{font-size:14px;color:var(--soft);padding:10px 14px;border-to
       <div><h3>Applied elsewhere</h3><p>Working with what's available returned in the FYP as a hard constraint: imports to Lebanon are slow and uncertain, so we designed around locally sold servos, bearings and 3D-printed parts.</p></div>
       <div><h3>Teamwork</h3><p>Reusing parts meant a lot of iterative fitting by hand. That taught our team to keep assembly simple and easy to inspect, and to agree on interfaces early.</p></div>
     </div></div>
-    <nav class="pn" aria-label="Pages"><a href="#ards060c"><span>←</span>ARDS 060C</a><a href="#growth">Growth &amp; direction<span>→</span></a></nav>
+    <nav class="pn" aria-label="Pages"><a href="#ards060c"><span>←</span>ARDS 060C</a><a href="#projects">All projects<span>→</span></a></nav>
   </div></div>
 </section>
 
-<!-- ================= GROWTH ================= -->
-<style>
-.tl{display:grid;gap:0;margin-top:20px;border-left:2px solid var(--line);padding-left:24px}
-.tl div{position:relative;padding-bottom:22px}
-.tl div::before{content:"";position:absolute;left:-31px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--acc)}
-.tl div:last-child::before{background:var(--acc)}
-.tl b{display:block}
-</style>
-<section id="v-growth" class="view" hidden>
-  <div class="band"><div class="wrap">
-    <h1>Growth and direction</h1>
-    <p class="soft" style="font-size:19px;max-width:40em">What these projects say about me as an engineer, where I fell short, and how I mean to use it.</p>
-    <div class="two" style="margin-top:28px">
-      <div class="refl">
-        <h3>Strengths, with evidence</h3>
-        <p><b>Reasoning from a model.</b> In the FYP, a single parametric definition generated the CAD, the mass properties and the dynamics model. That let us analyse six iterations the same day each one was made.</p>
-        <p><b>Correcting course with a method.</b> When the MECH 653 robot's actuator turned out weaker than designed, we re-placed the poles against 12 plant variants instead of tuning by feel.</p>
-        <p><b>Saying what a result rests on.</b> In MECH 525 we reported the weighting under which our own recommendation would lose.</p>
-      </div>
-      <div class="refl">
-        <h3>Challenges, with evidence</h3>
-        <p><b>Trusting numbers that hardware hasn't confirmed.</b> Our FYP servo limits and walking loads are still assumptions. I'm learning to write down the test that will check each one at the moment I make it.</p>
-        <p><b>Designing for people, not for engineers.</b> Our first Run Your Way kit failed because runners couldn't find where to open it.</p>
-        <p><b>Time and repetitions.</b> In MECH 653 we ran fewer test repetitions than planned, which weakens what we can claim.</p>
-      </div>
-    </div>
-  </div></div>
-
-  <div class="band dark"><div class="wrap two">
-    <div>
-      <h2>Lessons that carried over</h2>
-      <p class="soft">Specific places where one project changed how I approached the next.</p>
-    </div>
-    <div class="tl">
-      <div><b>Recycled materials → local sourcing</b><span class="soft">MECH 420's "work with what's there" became the FYP's design rule of locally sold servos and printed parts, because imports to Lebanon are unpredictable.</span></div>
-      <div><b>Safety factor → measured limits</b><span class="soft">One blanket factor in MECH 420 became separate holding and moving limits for each servo in the FYP, each with a bench test (T3).</span></div>
-      <div><b>Weak actuator → planned verification</b><span class="soft">MECH 653 showed that a real actuator can be much weaker than its model. In the FYP, the servo margins count as assumptions until the bench tests measure them.</span></div>
-      <div><b>Interviews ↔ surveys</b><span class="soft">The same semester taught me the same lesson twice. Runners struggling with V0 in ARDS 060C, and the MECH 525 survey ranking cooling 14th, both showed that users decide what matters, not the designer.</span></div>
-    </div>
-  </div></div>
-
-  <div class="band"><div class="wrap two" style="align-items:center">
-    <div>
-      <h2>Where I'm heading</h2>
-      <p>I want to go to graduate school in <b>control theory</b>. MECH 653 showed me how much depends on a controller that copes with a plant that isn't what you modelled. I've started down that path through undergraduate research with Dr. Abo Jaoude on LMI-based control of descriptor systems, using MATLAB with YALMIP and SDPT3.</p>
-      <p>Longer term, I want to <b>lecture</b>. Every project on this site has a section on what didn't work: a camera that cost too much torque, a robot that veered without its encoders noticing, a kit nobody could open. I'd like to help future students learn from those, so they start further ahead than we did.</p>
-      <div class="btns"><a class="btn alt" href="#fyp">Back to my final year project</a></div>
-    </div>
-    <div class="refl">
-      <h3>How I'll use this</h3>
-      <p><b>In graduate study:</b> keep treating models as hypotheses, and design the experiment that would prove them wrong.</p>
-      <p><b>In research:</b> report the conditions under which a result fails, as we did with the heading veer and the decision-matrix weights.</p>
-      <p style="margin:0"><b>In teaching:</b> design explanations the way we designed the kit, tested on the people who'll use them.</p>
-    </div>
-  </div></div>
-</section>
 
 </main>
 
@@ -509,7 +434,7 @@ dialog button{margin-top:10px;min-height:44px;padding:8px 18px;border-radius:999
 {
   const views=[...document.querySelectorAll('.view')].map(v=>v.id.slice(2));
   const navMap={mech653:'projects',mech525:'projects',mech420:'projects',ards060c:'projects'};
-  const titles={home:'',fyp:'Final year project',projects:'Projects',mech653:'MECH 653',mech525:'MECH 525 Varia',mech420:'MECH 420 Elevator',ards060c:'Run Your Way',growth:'Growth and direction'};
+  const titles={home:'',fyp:'Final year project',projects:'Projects',mech653:'MECH 653',mech525:'MECH 525 Varia',mech420:'MECH 420 Elevator',ards060c:'Run Your Way'};
   function show(){
     const h=location.hash.slice(1);
     const cur=views.includes(h)?h:'home';
